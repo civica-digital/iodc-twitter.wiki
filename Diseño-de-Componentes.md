@@ -19,5 +19,10 @@ progress = {
 
 ```
 api_keys: {
-"1": {"data": [access_key, access_secret, consumer_key, consumer_secret], "remaining-calls": { "friends":231, "followers":131, "messages":231}}
+"1": 
+    {
+        "data": [access_key, access_secret, consumer_key, consumer_secret], 
+        "remaining-calls": { "friends":231, "followers":131, "messages":231}
+    }
+}
 ```
